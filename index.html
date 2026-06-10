@@ -1,449 +1,231 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Roberto Gómez &mdash; </title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Free HTML5 Website Template by freehtml5.co" />
-	<meta name="keywords" content="free website templates, free html5, free template, free bootstrap, free website template, html5, css3, mobile first, responsive" />
-	<meta name="author" content="freehtml5.co" />
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Roberto Gómez is a Tech Lead and Senior Software Engineer specializing in backend platforms, cloud architecture, and technical leadership.">
+  <meta name="author" content="Roberto Gómez">
+  <meta name="theme-color" content="#0b1215">
+  <meta property="og:title" content="Roberto Gómez — Tech Lead & Senior Software Engineer">
+  <meta property="og:description" content="Backend engineering, cloud architecture, and senior technical leadership for teams building dependable software.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <title>Roberto Gómez — Tech Lead & Senior Software Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230b1215%22/><text x=%2232%22 y=%2242%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2230%22 font-weight=%22700%22 fill=%22%23c8ff7a%22>RG</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
+  <header class="site-header" data-header>
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="Roberto Gómez, home">
+        <span class="brand-mark">RG</span>
+        <span class="brand-name">Roberto Gómez</span>
+      </a>
 
-  	<!-- Facebook and Twitter integration -->
-	<meta property="og:title" content=""/>
-	<meta property="og:image" content=""/>
-	<meta property="og:url" content=""/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content=""/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
 
-	<link href="https://fonts.googleapis.com/css?family=Space+Mono" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Kaushan+Script" rel="stylesheet">
-	
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-nav>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#services">Collaboration</a>
+        <a class="nav-cta" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
 
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-grid shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span>Tech Lead · Senior Software Engineer</p>
+          <h1>I design and lead<br><em>backend systems</em><br>built to scale.</h1>
+          <p class="hero-lede">I help teams turn complex requirements into dependable software—combining hands-on backend engineering, cloud architecture, and pragmatic technical leadership.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+            <a class="button button-text" href="https://www.linkedin.com/in/robgom93/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="button button-text" href="https://github.com/rogomdi" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
+        <aside class="hero-profile reveal" aria-label="Professional profile">
+          <div class="portrait-wrap">
+            <img src="images/profile2.jpg" alt="Roberto Gómez" width="560" height="680">
+            <span class="portrait-label">Madrid · Remote</span>
+          </div>
+          <div class="profile-facts">
+            <div><strong>7+</strong><span>Years in backend<br>&amp; DevOps</span></div>
+            <div><strong>4</strong><span>Core disciplines</span></div>
+          </div>
+        </aside>
+      </div>
+      <div class="shell hero-foot reveal">
+        <span>Java &amp; Spring Boot</span><span>Cloud-native systems</span><span>Architecture &amp; delivery</span>
+      </div>
+    </section>
 
-	</head>
-	<body>
-		
-	<div class="fh5co-loader"></div>
-	
-	<div id="page">	
-	<header id="fh5co-header" class="fh5co-cover js-fullheight" role="banner" style="background-image:url(images/cover_bg_3.jpg);" data-stellar-background-ratio="0.5">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row">
-				<div class="col-md-8 col-md-offset-2 text-center">
-					<div class="display-t js-fullheight">
-						<div class="display-tc js-fullheight animate-box" data-animate-effect="fadeIn">
-							<div class="profile-thumb" style="background: url(images/profile2.jpg);"></div>
-							<h1><span>Roberto Gómez</span></h1>
-							<h3><span>Tech Lead / Senior Software Engineer</span></h3>
-							<p>
-								<ul class="fh5co-social-icons">
-									<li><a href="https://www.linkedin.com/in/robgom93/"><i class="icon-linkedin2"></i></a></li>
-									<li><a href="https://github.com/rogomdi"><i class="icon-github"></i></a></li>
-								</ul>
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</header>
+    <section class="section intro" aria-labelledby="intro-title">
+      <div class="shell split-heading reveal">
+        <p class="section-kicker">The short version</p>
+        <div>
+          <h2 id="intro-title">Engineering judgment from<br>design to production.</h2>
+          <p>I work where backend development, infrastructure, and delivery meet. That means making sound architectural decisions, writing production-ready software, and helping teams ship with greater clarity and confidence.</p>
+        </div>
+      </div>
+    </section>
 
-	<div id="fh5co-about" class="animate-box">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>About Me</h2>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-12">
-					<h2>Hi There!&#128075;</h2>
-					<p>I'm Roberto Gómez, a software engineer with 7 years of experience in backend development and DevOps. Since my beginnings in telecommunications engineering, I've been deeply involved in crafting robust applications using technologies like Java and Spring. My focus lies in designing scalable and efficient solutions, leading technical teams, and closely collaborating with DevOps teams, and working as one of them many times, to ensure successful cloud deployments. Passionate about innovation, I've explored fields like Big Data and AI, applying my skills to develop intelligent solutions that drive business success. </p>
-					<p>I firmly believe in the power of teamwork and collaboration to overcome challenges and achieve ambitious goals. I'm always eager to lend a helping hand or collaborate with fellow professionals in software engineering, so feel free to reach out if there's anything I can assist with!</p>
-					<p>
-						<ul class="fh5co-social-icons">
-							<li><a href="https://www.linkedin.com/in/robgom93/"><i class="icon-linkedin2"></i></a></li>
-							<li><a href="https://github.com/rogomdi"><i class="icon-github"></i></a></li>
-						</ul>
-					</p>
-				</div>
-			</div>
-		</div>
-	</div>
+    <section class="section section-dark" id="expertise" aria-labelledby="expertise-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker light">Expertise</p>
+            <h2 id="expertise-title">From architecture<br>to reliable delivery.</h2>
+          </div>
+          <p>Senior technical support across the full backend lifecycle—focused on maintainability, operational readiness, and business value.</p>
+        </div>
 
-	<div id="fh5co-resume" class="fh5co-bg-color">
-		<div class="container">
-			<div class="row animate-box">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>My Resume</h2>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-12 col-md-offset-0">
-					<ul class="timeline">
-						<li class="timeline-heading text-center animate-box">
-							<div><h2>Work Experience</h2></div>
-						</li>
-                                                <li class="animate-box timeline-unverted">
-                                                    <div class="timeline-badge"><i class="icon-suitcase"></i></div>
-                                                    <div class="timeline-panel">
-                                                        <div class="timeline-heading">
-                                                            <div class="company-info-left">
-                                                                <img src="images/basf.png" class="custom-icon"/>
-                                                            </div>
-                                                            <h4 class="position">Senior Software Engineer</h4>
-                                                            <h5 class="dates">June 2025 - Present</h5>
-                                                        </div>
-                                                        <div class="timeline-body">
-                                                            <p>Developing backend services using Java and Spring Boot, collaborating with DevOps to deploy services in cloud environments.</p>
-                                                        </div>
-                                                    </div>
-                                                </li>
-                                                <li class="timeline-inverted animate-box">
-                                                    <div class="timeline-badge"><i class="icon-suitcase"></i></div>
-                                                    <div class="timeline-panel">
-                                                        <div class="timeline-heading">
-                                                            <div class="company-info-right">
-                                                                <img src="images/tui.png" style="width: 100px;" class="custom-icon"/>
-                                                            </div>
-                                                            <h4 class="position">Senior Software Engineer</h4>
-                                                            <h5 class="dates">June 2024 - June 2025</h5>
-                                                        </div>
-                                                        <div class="timeline-body">
-                                                            <p>Developing backend services using Java 17/21, Spring Boot and multiple services from AWS.</p>
-                                                        </div>
-                                                    </div>
-                                                </li>
-                                                <li class="animate-box timeline-unverted">
-							<!-- <div class="timeline-badge"><i class="icon" style="background-size: contain; background-image: url(images/ing.png); background-position: center center;" alt="ing"></i></div> -->
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<div class="company-info-left">
-										<img src="images/ing.png" class="custom-icon"/>
-										<h3 class="timeline-title">ING Spain</h3>
-									</div>
-									<h4 class="position">Senior Software Engineer</h4>
-									<h5 class="dates">November 2022 - June 2024</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Developing backend services using Java 11/17 and Spring Boot, deploying services in Openshift using Azure Devops. Implementation and design of technical solutions, and propose improvements on the current systems/architecture.</p>
-								</div>
-							</div>
-						</li>
-						<li class="timeline-inverted animate-box">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<div class="company-info-right">
-										<img src="images/jeff.png" class="custom-icon"/>
-									</div>
-									<h4 class="position">Backend Tech Lead</h4>
-									<h5 class="dates">June 2022 - November 2022</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Developing backend services using Java 11/17 and Spring Boot, deploying services using Kubernetes, acting as a link between the backend and SRE, performing some SRE tasks on AWS, and designing technical solutions and improvements on the current architecture.</p>
-								</div>
-							</div>
-						</li>
-						<li class="animate-box timeline-unverted">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<div class="company-info-left">
-										<img src="images/basf.png" class="custom-icon"/>
-									</div>
-									<h4 class="position">Senior Software Engineer</h4>
-									<h5 class="dates">March 2021 - June 2022</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Developing backend services using Java 11 and Spring Boot, collaborating with the DevOps team to deploy services in Kubernetes (AKS), and performing maintenance tasks.</p>
-								</div>
-							</div>
-						</li>
-						<li class="animate-box timeline-inverted">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<div class="company-info-right">
-										<img src="images/taiger.png" class="custom-icon"/>
-									</div>
-									<h4 class="position">Tech Lead</h4>
-									<h5 class="dates">December 2019 - March 2021</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Tasks planning and assignments, software architecture designs and proposals, software development using Python as the main programming language, AWS and Azure deployments on Kubernetes (EKS and AKS).</p>
-								</div>
-								<br>
-								<div class="timeline-heading">
-									<h4 class="position">AI Software Engineer</h4>
-									<h5 class="dates">September 2019 - December 2019</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Development of a Natural Language Processing application using Python and Domain Driven Design.</p>
-								</div>
-								<br>
-								<div class="timeline-heading">
-									<h4 class="position">Software Engineer Team Lead</h4>
-									<h5 class="dates">March 2019 - September 2019</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Team lead of an squad by solving issues, assist my team mates and leading all the Scrum ceremonies. Collaborates on the software development using Java 8 in a microservices architecture using Spring.</p>
-								</div>
-								<br>
-								<div class="timeline-heading">
-									<h4 class="position">Backend/NLP Engineer</h4>
-									<h5 class="dates">October 2017 - March 2019</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Develop microservices involved on data extraction with NLP using Java 8 and deploying them in AWS environments. Participate actively on CI/CD designs and improvementes, and several Architecture designs.</p>
-								</div>
-							</div>
-						</li>
-						<li class="animate-box timeline-unverted">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<div class="company-info-left">
-										<img src="images/Minsait.png" style="width: 100px;" class="custom-icon"/>
-									</div>
-									<h4 class="position">Content Management Developer</h4>
-									<h5 class="dates">February 2016 - October 2017</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Development of Java applications, alongside managing and configuring search engines such as HPE IDOL or Elasticsearch. Additionally, I've been involved in scripting using Lua to enhance the indexed content within IDOL.</p>
-								</div>
-							</div>
-						</li>
-						<li class="timeline-inverted animate-box">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<div class="company-info-right">
-										<img src="images/KPMG.png" class="custom-icon"/>
-									</div>
-									<h4 class="position">FRM Consultant</h4>
-									<h5 class="dates">October 2015 - February 2016</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Development and documentation of SAS Base algorithms, and collaborate in benchmarking and LGD/PD calculation projects.</p>
-								</div>
-							</div>
-						</li>
-						<li class="animate-box timeline-unverted">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<div class="company-info-left">
-										<img src="images/management-solutions.svg" style="width: 100px;" class="custom-icon"/>
-									</div>
-									<h4 class="position">Developer</h4>
-									<h5 class="dates">March 2015 - October 2015</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Automate processes on the finance department by developing full-stack web applications using .Net, Visual Studio, C#, IIS.</p>
-								</div>
-							</div>
-						</li>
-						<br>
-						<li class="timeline-heading text-center animate-box">
-							<div><h3>Education</h3></div>
-						</li>
-						<li class="timeline-inverted animate-box">
-							<div class="timeline-badge"><i class="icon-graduation-cap"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<h3 class="timeline-title">Universidad Carlos III de Madrid</h3>
-									<h4 class="position">Bachelor's degree in Telecommunications Technologies Engineering</h4>
-									<h5 class="dates">September 2011 - October 2015</h5>
-								</div>
-								<div class="timeline-body">
-									<p>Studied Telecommunications Engineering but my focus was on technologies, systems and computer science.</p>
-								</div>
-							</div>
-						</li>
-			    	</ul>
-				</div>
-			</div>
-		</div>
-	</div>
-	
+        <div class="expertise-grid">
+          <article class="expertise-card reveal">
+            <span class="card-number">01</span>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"/></svg></div>
+            <h3>Backend Engineering</h3>
+            <p>Robust APIs, domain services, and distributed systems built primarily with Java, Spring Boot, and modern engineering practices.</p>
+          </article>
+          <article class="expertise-card reveal">
+            <span class="card-number">02</span>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.2 8.1 5 5 0 0 0 7 18Z"/><path d="M12 11v8m-3-3 3 3 3-3"/></svg></div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>Containerized workloads, CI/CD, and production deployments across AWS and Azure using Kubernetes, OpenShift, and Docker.</p>
+          </article>
+          <article class="expertise-card reveal">
+            <span class="card-number">03</span>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v4m0 0-7 5m7-5 7 5"/></svg></div>
+            <h3>Architecture &amp; Leadership</h3>
+            <p>Pragmatic system design, technical direction, and team enablement that connect engineering decisions to delivery goals.</p>
+          </article>
+          <article class="expertise-card reveal">
+            <span class="card-number">04</span>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a4 4 0 0 0-4 4v1a4 4 0 0 0-2 7.46V16a4 4 0 0 0 6 3.46A4 4 0 0 0 18 16v-.54A4 4 0 0 0 16 8V7a4 4 0 0 0-4-4Z"/><path d="M12 3v17M8 8h4m0 8h4"/></svg></div>
+            <h3>AI &amp; Data Solutions</h3>
+            <p>Applied experience in Python, NLP, search, and data-intensive systems—grounded in useful products rather than experiments alone.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-	<div id="fh5co-features" class="animate-box">
-		<div class="container">
-			<div class="services-padding">
-				<div class="row">
-					<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-						<h2>My Services</h2>
-					</div>
-				</div>
-				<div class="row">
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-laptop2"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>Backend</h3>
-								<p>Constantly working in crafting robust backend solutions for diverse business needs using Java and Spring Framework mainly.</p>
-							</div>
-						</div>
-					</div>
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Selected experience</p>
+            <h2 id="experience-title">A track record across<br>complex environments.</h2>
+          </div>
+          <p>Selected chapters from a career spanning enterprise platforms, product teams, consulting, and technical leadership.</p>
+        </div>
 
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-cloud"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>Devops</h3>
-								<p>Many years working with microservices architectures on cloud platforms, ensuring optimal performance, scalability, and reliability for modern applications.</p>
-							</div>
-						</div>
+        <div class="experience-list">
+          <article class="experience-row reveal">
+            <div class="experience-meta"><span>2022—Now</span><small>Enterprise &amp; product platforms</small></div>
+            <div class="experience-body">
+              <h3>Senior backend engineering in cloud environments</h3>
+              <p>Designing and developing Java and Spring Boot services across enterprise and travel platforms, with deployments spanning AWS, Azure DevOps, OpenShift, and cloud-native infrastructure.</p>
+              <ul><li>BASF</li><li>TUI</li><li>ING Spain</li></ul>
+            </div>
+            <span class="experience-mark" aria-hidden="true">↗</span>
+          </article>
 
-					</div>
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-chat"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>Consulting</h3>
-								<p>Guidance on software engineering best practices, microservices architectures and cloud deployments.</p>
-							</div>
-						</div>
-					</div>
-				</div>
+          <article class="experience-row reveal">
+            <div class="experience-meta"><span>2021—2022</span><small>Platform delivery</small></div>
+            <div class="experience-body">
+              <h3>Connecting backend delivery with SRE</h3>
+              <p>Led backend decisions and remained hands-on in Java services, Kubernetes delivery, AWS operations, and architecture improvements—bridging application and infrastructure concerns.</p>
+              <ul><li>Tech leadership</li><li>Kubernetes</li><li>AWS</li></ul>
+            </div>
+            <span class="experience-mark" aria-hidden="true">↗</span>
+          </article>
 
-			</div>
-		</div>
-	</div>
+          <article class="experience-row reveal">
+            <div class="experience-meta"><span>2017—2021</span><small>AI &amp; distributed systems</small></div>
+            <div class="experience-body">
+              <h3>From backend engineer to technical lead</h3>
+              <p>Progressed through engineering and leadership roles building Java and Python services for NLP products, shaping architecture, coordinating teams, and deploying workloads to EKS and AKS.</p>
+              <ul><li>Microservices</li><li>Python &amp; NLP</li><li>AWS &amp; Azure</li></ul>
+            </div>
+            <span class="experience-mark" aria-hidden="true">↗</span>
+          </article>
 
-	<div id="fh5co-skills" class="animate-box">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>Skills</h2>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-6">
-					<div class="progress-wrap">
-						<h3><span class="name-left">Java</span><span class="value-right">90%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-1 progress-bar-striped active" role="progressbar"
-						  aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">
-						  </div>
-						</div>
-					</div>
-					<div class="progress-wrap">
-						<h3><span class="name-left">Kubernetes/Docker</span><span class="value-right">80%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-2 progress-bar-striped active" role="progressbar"
-						  aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-						  </div>
-						</div>
-					</div>
-					<div class="progress-wrap">
-						<h3><span class="name-left">Python</span><span class="value-right">70%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-3 progress-bar-striped active" role="progressbar"
-						  aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width:70%">
-						  </div>
-						</div>
-					</div>
-					<div class="progress-wrap">
-						<h3><span class="name-left">AWS/Azure</span><span class="value-right">80%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-4 progress-bar-striped active" role="progressbar"
-						  aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-						  </div>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6">
-					<div class="progress-wrap">
-						<h3><span class="name-left">Spring Framework</span><span class="value-right">80%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-5 progress-bar-striped active" role="progressbar"
-						  aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-						  </div>
-						</div>
-					</div>
-					<div class="progress-wrap">
-						<h3><span class="name-left">SQL Databases</span><span class="value-right">70%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-striped active" role="progressbar"
-						  aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width:70%">
-						  </div>
-						</div>
-					</div>
-					<div class="progress-wrap">
-						<h3><span class="name-left">HTML5/CSS3</span><span class="value-right">50%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-1 progress-bar-striped active" role="progressbar"
-						  aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" style="width:50%">
-						  </div>
-						</div>
-					</div>
-					<div class="progress-wrap">
-						<h3><span class="name-left">NoSQL Databases</span><span class="value-right">70%</span></h3>
-						<div class="progress">
-						  <div class="progress-bar progress-bar-3 progress-bar-striped active" role="progressbar"
-						  aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width:70%">
-						  </div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+          <article class="experience-row reveal">
+            <div class="experience-meta"><span>Foundation</span><small>Engineering background</small></div>
+            <div class="experience-body">
+              <h3>Telecommunications engineering foundation</h3>
+              <p>Built an early technical base in software, information systems, search technologies, and data—backed by a Telecommunications Technologies Engineering degree.</p>
+              <ul><li>Universidad Carlos III de Madrid</li></ul>
+            </div>
+            <span class="experience-mark" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
 
-	<div class="js-scroll-down">
-		<a href="#bottom"><i class="icon-arrow-down22"></i></a>
-	</div>
-	
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
-	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Stellar Parallax -->
-	<script src="js/jquery.stellar.min.js"></script>
-	<!-- Easy PieChart -->
-	<script src="js/jquery.easypiechart.min.js"></script>
-	<!-- Google Map -->
-	<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCefOgb1ZWqYtj7raVSmN4PL2WkTrc-KyA&sensor=false"></script>
-	<script src="js/google_map.js"></script>
-	
-	<!-- Main -->
-	<script src="js/main.js"></script>
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="shell services-layout">
+        <div class="services-intro reveal">
+          <p class="section-kicker">How I can help</p>
+          <h2 id="services-title">Senior engineering support,<br>where it matters most.</h2>
+          <p>Best suited to focused engagements where hands-on execution and experienced technical judgment are both needed.</p>
+          <a class="text-link" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+        </div>
 
-	</body>
+        <div class="service-list">
+          <article class="service-item reveal"><span>01</span><div><h3>Backend development</h3><p>Production-ready APIs, services, integrations, and critical backend features.</p></div></article>
+          <article class="service-item reveal"><span>02</span><div><h3>Architecture reviews</h3><p>Clear assessment of system boundaries, scalability, technical debt, and delivery risk.</p></div></article>
+          <article class="service-item reveal"><span>03</span><div><h3>Modernization &amp; cloud</h3><p>Practical paths from legacy or fragile services toward maintainable, cloud-ready platforms.</p></div></article>
+          <article class="service-item reveal"><span>04</span><div><h3>Fractional technical leadership</h3><p>Part-time senior guidance for teams that need direction without a full-time leadership hire.</p></div></article>
+          <article class="service-item reveal"><span>05</span><div><h3>Delivery enablement</h3><p>CI/CD, containerization, deployment practices, and closer alignment between backend and platform teams.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stack" id="stack" aria-labelledby="stack-title">
+      <div class="shell">
+        <div class="section-head compact reveal">
+          <div><p class="section-kicker">Technical toolkit</p><h2 id="stack-title">Tools chosen for the problem.</h2></div>
+          <p>Deepest experience in the Java ecosystem, supported by a broad cloud and platform toolkit.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-group reveal"><h3>Backend</h3><div class="tags"><span>Java</span><span>Spring Boot</span><span>Microservices</span><span>REST APIs</span><span>Domain-Driven Design</span></div></div>
+          <div class="stack-group reveal"><h3>Cloud</h3><div class="tags"><span>AWS</span><span>Azure</span><span>EKS</span><span>AKS</span><span>OpenShift</span></div></div>
+          <div class="stack-group reveal"><h3>Platform &amp; DevOps</h3><div class="tags"><span>Kubernetes</span><span>Docker</span><span>CI/CD</span><span>Azure DevOps</span><span>Observability</span></div></div>
+          <div class="stack-group reveal"><h3>Data &amp; AI</h3><div class="tags"><span>Python</span><span>NLP</span><span>SQL</span><span>NoSQL</span><span>Elasticsearch</span><span>Big Data</span></div></div>
+          <div class="stack-group reveal"><h3>Leadership</h3><div class="tags"><span>System Design</span><span>Architecture</span><span>Technical Strategy</span><span>Team Enablement</span><span>Agile Delivery</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner reveal">
+        <p class="section-kicker light">Start a conversation</p>
+        <h2 id="contact-title">Building something that needs<br><em>senior technical perspective?</em></h2>
+        <p>If you are modernizing backend services, designing a cloud platform, or need experienced technical support for a focused project, feel free to reach out.</p>
+        <div class="contact-actions">
+          <a class="button button-light" href="https://www.linkedin.com/in/robgom93/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          <span>Selective freelance, consulting,<br>and part-time collaborations.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© <span data-year>2026</span> Roberto Gómez</p>
+      <p>Backend · Cloud · Technical Leadership</p>
+      <div><a href="https://www.linkedin.com/in/robgom93/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/rogomdi" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
 </html>
-
